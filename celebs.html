@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="celebsPageTitle">Celebrities — Star Connect</title>
+  <link rel="stylesheet" href="main.css?v=15" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-dot"></div>
+        <div class="brand-text">
+          <div class="brand-name">Star Connect</div>
+          <div class="brand-sub" data-i18n="navCelebrities">Celebrities</div>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="celebs.html" data-i18n="navCelebrities">Celebrities</a>
+        <a href="fan-card.html" data-i18n="navFanCard">Fan Card</a>
+        <a href="https://star-connect-com.web.app/donate.html" data-i18n="navSupport">Support</a>
+        <a href="checkout.html" data-i18n="navBook">Book</a>
+        <span id="desktopNavAdmin"></span>
+      </nav>
+
+      <div class="topbar-actions">
+        <select id="currencySelect" class="sc-select"></select>
+        <select id="languageSelect" class="sc-select"></select>
+        <div id="desktopAuth" class="hide-sm"></div>
+        <button id="menuBtn" class="sc-btn sc-btn-ghost show-sm" aria-label="Menu" type="button">☰</button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="celebs.html" data-i18n="navCelebrities">Celebrities</a>
+      <a href="fan-card.html" data-i18n="navFanCard">Fan Card</a>
+      <a href="https://star-connect-com.web.app/donate.html" data-i18n="navSupport">Support</a>
+      <a href="checkout.html" data-i18n="navBook">Book</a>
+      <div id="mobileNavAdmin"></div>
+      <div id="mobileAuth" class="mobile-auth"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2 data-i18n="celebsTitle">Browse celebrities</h2>
+          <p data-i18n="celebsLead">Search and choose who you want to connect with.</p>
+        </div>
+      </div>
+
+      <div class="filters">
+        <input
+          id="search"
+          class="inp"
+          data-i18n-placeholder="celebsSearchPlaceholder"
+          placeholder="Search by name or category…"
+        />
+      </div>
+
+      <div id="grid" class="celeb-grid"></div>
+    </section>
+  </main>
+
+  <script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+  <script defer src="firebase-init.js?v=1"></script>
+  <script defer src="config.js?v=15"></script>
+  <script defer src="data.js?v=15"></script>
+  <script defer src="main.js?v=15"></script>
+  <script defer src="celebs.js?v=4"></script>
+  <script src="https://pl29132164.profitablecpmratenetwork.com/3b/65/9a/3b659aab338aac2ec5b0cbe3c53d28d8.js"></script>
+
+</body>
+</html>

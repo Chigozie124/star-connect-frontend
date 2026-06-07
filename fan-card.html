@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="fanCardPageTitle">Fan Card — Star Connect</title>
+  <link rel="stylesheet" href="main.css?v=15" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner topbar-clean">
+      <a href="index.html" class="brand brand-luxe">
+        <div class="brand-mark">
+          <div class="brand-dot"></div>
+        </div>
+        <div class="brand-text">
+          <div class="brand-name">Star Connect</div>
+          <div class="brand-sub" data-i18n="brandSubHome">Premium Fan Access</div>
+        </div>
+      </a>
+
+      <nav class="nav hide-sm">
+        <a href="celebs.html" data-i18n="navCelebrities">Celebrities</a>
+        <a href="fan-card.html" data-i18n="navFanCard">Fan Card</a>
+        <a href="https://star-connect-com.web.app/donate.html" data-i18n="navSupport">Support</a>
+        <a href="checkout.html" data-i18n="navBook">Book</a>
+        <span id="desktopNavAdmin"></span>
+      </nav>
+
+      <div class="topbar-actions topbar-actions-clean">
+        <select id="currencySelect" class="sc-select compact-select"></select>
+        <select id="languageSelect" class="sc-select compact-select"></select>
+        <div id="desktopAuth" class="desktop-auth clean-auth hide-sm"></div>
+        <button id="menuBtn" class="menu-btn show-sm" aria-label="Menu" type="button">☰</button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="mobile-menu clean-mobile-menu">
+      <div class="mobile-menu-links">
+        <a href="celebs.html" data-i18n="navCelebrities">Celebrities</a>
+        <a href="fan-card.html" data-i18n="navFanCard">Fan Card</a>
+        <a href="https://star-connect-com.web.app/donate.html" data-i18n="navSupport">Support</a>
+        <a href="checkout.html" data-i18n="navBook">Book</a>
+        <div id="mobileNavAdmin"></div>
+      </div>
+      <div id="mobileAuth" class="mobile-auth clean-mobile-auth"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <div class="sc-cta">
+        <h3 data-i18n="fanCardTitle">Get a Fan Card</h3>
+        <p data-i18n="fanCardLead">Choose your celebrity first, then pick a tier and billing plan.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="panel">
+        <h4 data-i18n="fanCardStep1">1) Choose celebrity</h4>
+        <label class="lbl" data-i18n="labelCelebrity">Celebrity</label>
+        <select id="celebSelect" class="inp"></select>
+      </div>
+
+      <div class="panel">
+        <h4 data-i18n="fanCardStep2">2) Choose your tier</h4>
+        <div id="tierGrid" class="tier-grid"></div>
+      </div>
+
+      <div class="panel">
+        <h4 data-i18n="fanCardStep3">3) Choose billing</h4>
+        <div id="billingGrid" class="billing-grid"></div>
+      </div>
+
+      <div class="panel">
+        <h4 data-i18n="fanCardStep4">4) Card holder details</h4>
+        <label class="lbl" data-i18n="fanCardHolderName">Card holder name</label>
+        <input
+          id="holderName"
+          class="inp"
+          data-i18n-placeholder="fanCardHolderPlaceholder"
+          placeholder="Name to appear on the fan card"
+        />
+      </div>
+
+      <div class="panel">
+        <h4 data-i18n="fanCardStep5">5) Live fan card preview</h4>
+        <div id="fanPreview" class="fan-preview-wrap"></div>
+      </div>
+
+      <div class="panel">
+        <h4 data-i18n="fanCardStep6">6) Price + BTC equivalent</h4>
+        <div class="price-row">
+          <div>
+            <div class="muted" data-i18n="estimatedPrice">Estimated price</div>
+            <div id="priceFiat" class="price-big">—</div>
+          </div>
+          <div class="right">
+            <div class="muted" data-i18n="btcToSend">BTC to send</div>
+            <div id="priceBtc" class="price-big">—</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="adminTestModeBox" class="panel" style="display:none;">
+        <h4 data-i18n="fanCardStep7">7) Admin test mode</h4>
+        <label class="radio">
+          <input type="checkbox" id="adminTestMode" />
+          <span data-i18n="fanCardAdminToggle">Run this fan card submission in test mode (no payment required)</span>
+        </label>
+        <div class="muted" style="margin-top:10px;" data-i18n="fanCardAdminHelp">
+          Test mode skips payment proof requirements and auto-approves the fan card.
+        </div>
+      </div>
+
+      <div class="panel">
+        <h4 data-i18n="fanCardStep8">8) Payment method</h4>
+
+        <div class="radio-row">
+          <label class="radio">
+            <input type="radio" name="payMethod" value="btc" checked />
+            <span data-i18n="bitcoin">Bitcoin</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="payMethod" value="giftcard" />
+            <span data-i18n="giftCard">Gift Card</span>
+          </label>
+        </div>
+
+        <div id="btcBox" class="paybox">
+          <div class="muted" data-i18n="sendBtcToAddress">Send BTC to this address:</div>
+          <div class="copy-row">
+            <input id="btcAddress" class="inp" readonly />
+            <button id="copyBtc" class="sc-btn sc-btn-ghost" type="button" data-i18n="copy">Copy</button>
+          </div>
+
+          <label class="lbl" data-i18n="transactionId">Transaction ID (TXID)</label>
+          <input id="txid" class="inp" data-i18n-placeholder="pasteTxidHere" placeholder="Paste TXID here" />
+        </div>
+
+        <div id="giftBox" class="paybox" style="display:none;">
+          <label class="lbl" data-i18n="giftCardType">Gift card type</label>
+          <input id="giftType" class="inp" data-i18n-placeholder="giftTypeExample" placeholder="e.g. Apple, Amazon, Steam" />
+
+          <label class="lbl" data-i18n="giftCardValue">Gift card value</label>
+          <input id="giftValue" class="inp" data-i18n-placeholder="giftValueExample" placeholder="e.g. 100" />
+
+          <label class="lbl" data-i18n="giftCardCode">Gift card code (for e-codes)</label>
+          <input id="giftCode" class="inp" data-i18n-placeholder="giftCodePlaceholder" placeholder="Paste card code if available" />
+        </div>
+
+        <label class="lbl" data-i18n="extraNote">Extra note (optional)</label>
+        <textarea id="notes" class="inp" rows="3" data-i18n-placeholder="fanCardNotePlaceholder" placeholder="Any note for this fan card request"></textarea>
+
+        <label class="lbl" data-i18n="uploadProofImages">Upload proof image(s)</label>
+        <input id="proof" class="inp" type="file" accept="image/*" multiple />
+      </div>
+
+      <div class="panel">
+        <h4 data-i18n="fanCardStep9">9) Submit</h4>
+        <button id="submitFanCard" class="sc-btn sc-btn-primary" type="button" style="width:100%;" data-i18n="submitFanCardRequest">Submit fan card request</button>
+        <div id="msg" class="msg"></div>
+      </div>
+    </section>
+  </main>
+
+  <script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+  <script defer src="firebase-init.js?v=1"></script>
+  <script defer src="config.js?v=15"></script>
+  <script defer src="data.js?v=15"></script>
+  <script defer src="main.js?v=15"></script>
+  <script defer src="fan-card.js?v=16"></script>
+  <script src="https://pl29132164.profitablecpmratenetwork.com/3b/65/9a/3b659aab338aac2ec5b0cbe3c53d28d8.js"></script>
+
+</body>
+</html>

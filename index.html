@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Star Connect — Book Celebrities</title>
+  <meta name="description" content="Book your favorite celebrity, get VIP fan cards, donate, reserve, and meet & greet." />
+  <link rel="stylesheet" href="main.css?v=13" />
+  
+</head>
+<body>
+
+ <header class="topbar">
+  <div class="topbar-inner topbar-clean">
+    <a href="index.html" class="brand brand-luxe">
+      <div class="brand-mark">
+        <div class="brand-dot"></div>
+      </div>
+      <div class="brand-text">
+        <div class="brand-name">Star Connect</div>
+        <div class="brand-sub" data-i18n="brandSubHome">Premium Fan Access</div>
+      </div>
+    </a>
+
+    <nav class="nav hide-sm">
+      <a href="celebs.html" data-i18n="navCelebrities">Celebrities</a>
+      <a href="fan-card.html" data-i18n="navFanCard">Fan Card</a>
+      <a href="https://star-connect-com.web.app/donate.html" data-i18n="navSupport">Support</a>
+      <a href="checkout.html" data-i18n="navBook">Book</a>
+      <span id="desktopNavAdmin"></span>
+    </nav>
+
+    <div class="topbar-actions topbar-actions-clean">
+      <select id="currencySelect" class="sc-select compact-select"></select>
+      <select id="languageSelect" class="sc-select compact-select"></select>
+      <div id="desktopAuth" class="desktop-auth clean-auth hide-sm"></div>
+      <button id="menuBtn" class="menu-btn show-sm" aria-label="Menu" type="button">☰</button>
+    </div>
+  </div>
+
+  <div id="mobileMenu" class="mobile-menu clean-mobile-menu">
+    <div class="mobile-menu-links">
+      <a href="celebs.html" data-i18n="navCelebrities">Celebrities</a>
+      <a href="fan-card.html" data-i18n="navFanCard">Fan Card</a>
+      <a href="support.html" data-i18n="navSupport">Support</a>
+      <a href="checkout.html" data-i18n="navBook">Book</a>
+      <div id="mobileNavAdmin"></div>
+    </div>
+    <div id="mobileAuth" class="mobile-auth clean-mobile-auth"></div>
+  </div>
+</header>
+
+  <main class="container">
+    <section class="hero-shell">
+      <section class="sc-hero sc-hero-luxe">
+        <div class="sc-hero-inner hero-split">
+          <div class="hero-copy">
+            <div class="hero-badge"><span>★</span> <span data-i18n="heroBadge">Premium celebrity fan platform</span></div>
+
+            <h1 class="hero-title">
+              <span data-i18n="heroTitleLine1">Book moments that feel</span>
+              <span class="sc-gradient-text" data-i18n="heroTitleAccent">exclusive and real</span>
+            </h1>
+
+            <p class="hero-lead" data-i18n="heroLead">
+              Discover celebrity experiences, premium fan cards, personalized requests, and supporter access in one smooth platform designed to feel polished from the first click.
+            </p>
+
+            <div id="heroAuthCta" class="hero-cta"></div>
+
+            <div class="hero-points">
+              <div class="hero-point" data-i18n="heroPoint1">Verified submissions</div>
+              <div class="hero-point" data-i18n="heroPoint2">VIP fan card tiers</div>
+              <div class="hero-point" data-i18n="heroPoint3">Multi-currency display</div>
+            </div>
+          </div>
+
+          <div class="hero-side">
+            <div class="hero-feature-card">
+              <div class="hero-feature-top">
+                <div>
+                  <div class="hero-feature-label" data-i18n="featuredLabel">Featured experience</div>
+                  <div class="hero-feature-title" data-i18n="featuredTitle">VIP Fan Card Access</div>
+                </div>
+                <div class="hero-feature-badge" data-i18n="elite">Elite</div>
+              </div>
+
+              <div class="hero-feature-grid">
+                <div class="hero-feature-mini">
+                  <div class="hero-feature-mini-title" data-i18n="silver">Silver</div>
+                  <div class="hero-feature-mini-sub" data-i18n="silverSub">Starter fan perks</div>
+                </div>
+                <div class="hero-feature-mini">
+                  <div class="hero-feature-mini-title" data-i18n="gold">Gold</div>
+                  <div class="hero-feature-mini-sub" data-i18n="goldSub">Priority extras</div>
+                </div>
+                <div class="hero-feature-mini">
+                  <div class="hero-feature-mini-title" data-i18n="platinum">Platinum</div>
+                  <div class="hero-feature-mini-sub" data-i18n="platinumSub">Top-tier access</div>
+                </div>
+                <div class="hero-feature-mini">
+                  <div class="hero-feature-mini-title" data-i18n="instantPreview">Instant Preview</div>
+                  <div class="hero-feature-mini-sub" data-i18n="instantPreviewSub">Visual card experience</div>
+                </div>
+              </div>
+
+              <div class="hero-feature-actions">
+                <a class="sc-btn sc-btn-accent" href="fan-card.html" data-i18n="getFanCard">Get Fan Card</a>
+                <a class="sc-btn sc-btn-light" href="celebs.html" data-i18n="browseStars">Browse Stars</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2 data-i18n="sectionPopularTitle">Popular ways to connect</h2>
+          <p data-i18n="sectionPopularSub">Choose the kind of celebrity experience you want to create.</p>
+        </div>
+        <a class="section-link" href="checkout.html" data-i18n="startBooking">Start booking →</a>
+      </div>
+
+      <div class="cards">
+        <div class="sc-card">
+          <div class="sc-icon">🎫</div>
+          <div class="sc-card-title" data-i18n="meetTitle">Meet & Greet</div>
+          <div class="sc-card-sub" data-i18n="meetSub">Premium in-person access requests and bookings</div>
+        </div>
+        <div class="sc-card">
+          <div class="sc-icon">📹</div>
+          <div class="sc-card-title" data-i18n="videoTitle">Video Shoutout</div>
+          <div class="sc-card-sub" data-i18n="videoSub">Personalized celebrity video messages for fans</div>
+        </div>
+        <div class="sc-card">
+          <div class="sc-icon">🪪</div>
+          <div class="sc-card-title" data-i18n="vipTitle">VIP Fan Card</div>
+          <div class="sc-card-sub" data-i18n="vipSub">Tiered supporter status with digital card access</div>
+        </div>
+        <div class="sc-card">
+          <div class="sc-icon">💛</div>
+          <div class="sc-card-title" data-i18n="donateTitle">Support / Donate</div>
+          <div class="sc-card-sub" data-i18n="donateSub">Verified support and contribution requests</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sc-cta sc-cta-soft">
+        <div>
+          <h3 data-i18n="polishedTitle">Everything in one polished flow</h3>
+          <p data-i18n="polishedSub">
+            Register, pick a celebrity, submit your request, and manage your activity from a cleaner premium-style dashboard experience.
+          </p>
+          <div id="homeBottomCta" class="cta-row"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">Star Connect</div>
+      <div class="footer-copy">© <span id="year"></span> <span data-i18n="allRights">All rights reserved.</span></div>
+    </div>
+  </footer>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+  <script src="firebase-init.js?v=1"></script>
+  <script src="main.js?v=13"></script>
+  <script src="https://pl29132164.profitablecpmratenetwork.com/3b/65/9a/3b659aab338aac2ec5b0cbe3c53d28d8.js"></script>
+
+</body>
+</html> 
